@@ -36,7 +36,7 @@ achievements from every platform and account you play on.
 
 ## Get started
 
-1. Sign in at [gowithme.club](https://gowithme.club) with Google or Telegram.
+1. Sign in at [gowithme.club](https://gowithme.club) with Google, Telegram or Discord.
 2. Connect your accounts in the settings; each one has a step-by-step guide.
 3. Your profile fills in by itself.
 
